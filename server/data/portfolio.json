@@ -1,66 +1,95 @@
 {
   "personal": {
     "name": "Deepansh Singh",
-    "title": "Web Developer & Engineering Student",
+    "title": "BCA Student & Web Developer",
     "taglines": [
       "Web Developer",
+      "Frontend Developer",
       "Student Developer",
-      "Full-Stack Developer",
-      "Tech Enthusiast"
+      "Full-Stack Learner"
     ],
-    "bio": "I'm an engineering student and web developer building practical applications across the frontend and backend. My projects explore emergency coordination, education software, and payroll management. I'm currently strengthening my Git and GitHub skills and exploring cloud computing and open source.",
-    "location": "Bahraich, Uttar Pradesh",
-    "relocate": "Willing to relocate to Lucknow, Uttar Pradesh",
+    "bio": "I'm a BCA student and web developer based in the Greater Lucknow Area. I build user-focused web and mobile applications and have experience in frontend development, software engineering, and student leadership. At Softpro India Computer Technologies, I worked with programming languages, SQL, REST APIs, Git, testing, and debugging. I also coordinated events and team activities for the Literati Cell at SRMCEM. I'm currently developing my full-stack and mobile skills and exploring new opportunities.",
+    "location": "Greater Lucknow Area",
+    "relocate": "Open to hybrid and remote frontend developer roles in Greater Lucknow",
     "email": "singhdeepansh235@gmail.com"
   },
   "stats": {
-    "projects": 4,
-    "skills": 10,
-    "certifications": 2
+    "projects": 5,
+    "skills": 23,
+    "certifications": 8
   },
   "skills": {
     "technical": [
       {
-        "name": "Web Development",
-        "icon": "globe"
+        "name": "JavaScript"
       },
       {
-        "name": "React Native",
-        "icon": "smartphone"
+        "name": "Java"
       },
       {
-        "name": "SQL",
-        "icon": "database"
+        "name": "Python"
       },
       {
-        "name": "Microsoft Office",
-        "icon": "file-text"
+        "name": "HTML"
       },
       {
-        "name": "Problem Solving",
-        "icon": "lightbulb"
+        "name": "CSS"
+      },
+      {
+        "name": "React.js"
+      },
+      {
+        "name": "React Native"
+      },
+      {
+        "name": "Full-Stack Development"
+      },
+      {
+        "name": "JavaScript Frameworks"
+      },
+      {
+        "name": "SQL"
+      },
+      {
+        "name": "Website Building"
+      },
+      {
+        "name": "Machine Learning"
+      },
+      {
+        "name": "Data Analysis"
+      },
+      {
+        "name": "Artificial Intelligence (AI)"
+      },
+      {
+        "name": "Cybersecurity"
+      },
+      {
+        "name": "Cyber Defense"
       }
     ],
     "soft": [
       {
-        "name": "Leadership",
-        "icon": "users"
+        "name": "Coordination"
       },
       {
-        "name": "Organisational Skills",
-        "icon": "layout"
+        "name": "Leadership"
       },
       {
-        "name": "Communication",
-        "icon": "message-circle"
+        "name": "Team Management"
       },
       {
-        "name": "Customer Service",
-        "icon": "heart-handshake"
+        "name": "Communication"
       },
       {
-        "name": "Administrative Experience",
-        "icon": "briefcase"
+        "name": "Event Management"
+      },
+      {
+        "name": "Problem Solving"
+      },
+      {
+        "name": "Time Management"
       }
     ]
   },
@@ -76,7 +105,8 @@
       ],
       "github": "https://github.com/singhdeepansh235-cloud/Life-Link",
       "demo": "https://life-link-3ci619h78-deepanshs-projects-74179176.vercel.app",
-      "featured": true
+      "featured": true,
+      "period": "Jan 2026 – Mar 2026"
     },
     {
       "title": "ClassPilot",
@@ -92,52 +122,161 @@
       "featured": true
     },
     {
-      "title": "Payroll Management System",
+      "title": "Employee Payroll Management System",
       "category": "Business application",
       "description": "A full-stack employee management and payroll application with attendance, leave, payroll reporting, and a React interface backed by a Spring Boot API.",
-      "tags": ["Java", "Spring Boot", "React", "Tailwind CSS"],
+      "tags": [
+        "Java 21",
+        "Spring Boot",
+        "Spring Security",
+        "MySQL",
+        "React"
+      ],
       "github": "https://github.com/singhdeepansh235-cloud/payroll",
-      "featured": false
+      "featured": false,
+      "period": "Jun 2026 – Jul 2026"
     },
     {
-      "title": "Sentinal-Fuzz",
+      "title": "Sentinel Fuzz",
       "category": "Developer tooling",
       "description": "A Python project for web application security testing with a command-line interface and an optional browser dashboard. The repository is under active development.",
-      "tags": ["Python", "FastAPI", "Web Testing"],
+      "tags": [
+        "Python",
+        "FastAPI",
+        "Web Testing"
+      ],
       "github": "https://github.com/singhdeepansh235-cloud/gaurd",
       "demo": "https://gaurd-nine.vercel.app",
+      "featured": false,
+      "period": "Nov 2025 – Jan 2026"
+    },
+    {
+      "title": "Portfolio",
+      "category": "Personal website",
+      "period": "May 2026 – Jun 2026",
+      "description": "A responsive personal portfolio showcasing projects, skills, and experience, with a focus on accessibility and a clear user experience.",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "github": "https://github.com/singhdeepansh235-cloud/PORTFOLIO",
       "featured": false
     }
   ],
   "education": [
     {
-      "degree": "12th Pass",
+      "degree": "Bachelor of Computer Applications (BCA)",
+      "institution": "Shri Ramswaroop Memorial College of Engineering and Management, Lucknow",
+      "period": "Aug 2025 – Aug 2028",
+      "board": "University of Lucknow · In progress",
+      "description": "Course skills include SQL and Python."
+    },
+    {
+      "degree": "Senior Secondary (Class 12)",
       "institution": "Oxford Public School-Nagar",
+      "period": "2025",
       "location": "Uttar Pradesh",
-      "board": "CBSE | English Medium",
-      "year": "2025",
-      "score": "62",
-      "achievements": [
-        "NCC Group Captain"
-      ]
+      "board": "CBSE · English Medium"
     }
   ],
   "certifications": [
     {
-      "title": "Certificate of Participation in Ideation Phase of Hacksagon 2026",
-      "issuer": "Hacksagon",
-      "date": "March 2026",
-      "highlight": "Top Performer in Web Development Track"
+      "title": "Growth and Operations",
+      "issuer": "SPARKIIT",
+      "date": "Oct 2026"
+    },
+    {
+      "title": "Participation Certificate",
+      "issuer": "SPARKIIT",
+      "date": "Aug 2026"
+    },
+    {
+      "title": "Training Accomplishment Certificate",
+      "issuer": "SPARKIIT",
+      "date": "Aug 2026"
+    },
+    {
+      "title": "Internship Certificate",
+      "issuer": "SPARKIIT",
+      "date": "Aug 2026"
+    },
+    {
+      "title": "Internship Certificate",
+      "issuer": "Softpro India Computer Technologies (P) Ltd.",
+      "date": "Jul 2026"
+    },
+    {
+      "title": "Cyber Hunt 2026",
+      "issuer": "Data Council Nagpur",
+      "date": "Jul 2026",
+      "highlight": "Certificate of participation"
+    },
+    {
+      "title": "Hacksagon 2026 — Ideation Phase",
+      "issuer": "Unstop",
+      "date": "Mar 2026",
+      "highlight": "Top 5 team · Relentless RECON"
     },
     {
       "title": "CodeRush 2.0",
-      "issuer": "Babu Banarasi Das Northern India Institute of Technology",
-      "date": "Apr 2026",
-      "highlight": "Top Performer in Web Development Track"
+      "issuer": "Babu Banarasi Das Northern India Institute of Technology, Lucknow",
+      "date": "Apr 2026"
     }
   ],
   "social": {
     "linkedin": "https://www.linkedin.com/in/deepansh-singh-559598379/",
     "github": "https://github.com/singhdeepansh235-cloud"
-  }
+  },
+  "experience": [
+    {
+      "title": "Professional Development",
+      "organization": "Career break",
+      "period": "Dec 2026 – Present",
+      "location": "Lucknow",
+      "description": "Developing technical skills and exploring professional opportunities."
+    },
+    {
+      "title": "Coordinator, Literature and Art Society",
+      "organization": "SRMCEM Lucknow · Freelance",
+      "period": "Oct 2025 – Nov 2026",
+      "location": "Lucknow · On-site",
+      "highlights": [
+        "Coordinated team responsibilities and helped plan college events and activities.",
+        "Contributed creative and promotional ideas while collaborating with students and faculty.",
+        "Developed communication, public speaking, and time management skills."
+      ]
+    },
+    {
+      "title": "Frontend Developer",
+      "organization": "SPARKIIT · Internship",
+      "period": "May 2026 – Aug 2026",
+      "location": "Lucknow · Remote",
+      "description": "Frontend development internship."
+    },
+    {
+      "title": "Junior Software Engineer",
+      "organization": "Softpro India Computer Technologies (P) Ltd. · Full-time",
+      "period": "Jun 2026 – Jul 2026",
+      "location": "Lucknow · On-site",
+      "highlights": [
+        "Practised Java, Python, JavaScript, SQL, and database design.",
+        "Developed experience with REST API integration, Git and GitHub, testing, and debugging.",
+        "Learned software development lifecycle practices, coding standards, and team documentation."
+      ]
+    },
+    {
+      "title": "Campus Ambassador",
+      "organization": "Entrepreneurship Development Cell, IIT Delhi · Part-time",
+      "period": "Dec 2025 – Feb 2026",
+      "location": "Delhi · Remote",
+      "description": "Explored entrepreneurship, startup building, networking, leadership, and problem-solving."
+    },
+    {
+      "title": "NCC Group Captain",
+      "organization": "National Cadet Corps · Oxford Public School",
+      "period": "2024 – 2025",
+      "description": "Supported cadet leadership, parade drills, teamwork, and school event coordination."
+    }
+  ]
 }

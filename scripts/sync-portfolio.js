@@ -16,7 +16,7 @@ function replaceBlock(name, content) {
   const from = page.indexOf(start);
   const to = page.indexOf(end, from);
   if (from < 0 || to < 0) throw new Error(`Missing block: ${name}`);
-  page = page.slice(0, from + start.length) + '\n' + content + '\n' + page.slice(to);
+  page = page.slice(0, from + start.length) + '\n' + content.replace(/^[ \t]+$/gm, '') + '\n' + page.slice(to);
 }
 
 const codeIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-12-2 16"/></svg>';
@@ -50,6 +50,7 @@ replaceBlock('project-cards', data.projects.map((project, index) => {
           </div>
           <p class="project-category">${escape(project.category)}</p>
           <h3 class="project-title">${escape(project.title)}</h3>
+          ${project.period ? `<p class="project-period">${escape(project.period)}</p>` : ''}
           <p class="project-desc">${escape(project.description)}</p>
           <div class="project-tags">${project.tags.map(tag => `<span class="project-tag">${escape(tag)}</span>`).join('')}</div>
           <div class="project-actions">${links.join('')}</div>
@@ -57,7 +58,14 @@ replaceBlock('project-cards', data.projects.map((project, index) => {
 }).join('\n'));
 
 replaceBlock('profile-bio', `          <p class="about-desc">${escape(data.personal.bio)}</p>`);
-page = page.replace(/data-count="\d+"(?=([^>]*>0<\/div>\s*<div class="stat-label">Projects<))/,
-  `data-count="${data.projects.length}"`);
+require('./render-profile-sections')(data, replaceBlock, escape);
+for (const [label, count] of Object.entries({
+  Projects: data.projects.length,
+  Skills: data.skills.technical.length + data.skills.soft.length,
+  Certifications: data.certifications.length
+})) {
+  const pattern = new RegExp(`data-count="\\d+"(?=[^>]*>0</div>\\s*<div class="stat-label">${label}</div>)`);
+  page = page.replace(pattern, `data-count="${count}"`);
+}
 page = page.replace(/data-taglines="[^"]*"/, `data-taglines="${escape(JSON.stringify(data.personal.taglines))}"`);
 fs.writeFileSync(pagePath, page);

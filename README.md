@@ -9,7 +9,7 @@ It features a premium, non-neon dark theme ("Ice-Amethyst" palette), smooth micr
 - **Premium UI/UX**: Custom design system using CSS variables, featuring a sleek obsidian background, periwinkle and slate-blue gradients, and glassmorphic elements.
 - **Interactive Elements**: Custom cursor blinking, typing effects, hover-glows on cards, and animated ambient background blobs.
 - **Smooth Navigation**: Sticky navigation bar, scroll-spy highlights, mobile-friendly toggle menu, and a floating Back-to-Top button.
-- **Portfolio Content**: Project cards and profile copy are rendered from `server/data/portfolio.json`. Other sections are edited in `public/index.html`.
+- **Portfolio Content**: Profile copy, skills, experience, education, certifications, and project cards are rendered from `server/data/portfolio.json`.
 - **Working Contact Form**: Built-in Node.js/Express backend integrated with `nodemailer` to send contact form submissions directly to your email, while keeping a backup in local JSON.
 - **Serverless Ready**: Pre-configured `vercel.json` for effortless deployment on Vercel, separating static assets and the Express API serverless function.
 
@@ -53,9 +53,9 @@ The server will start on `http://localhost:3000`.
 - The frontend will be served at the root (`/`).
 - The API endpoints are accessible at `/api/contact` and `/api/portfolio`.
 
-### Updating projects and profile copy
+### Updating portfolio content
 
-Edit `server/data/portfolio.json`, then run `npm run sync:portfolio`. Commit the updated JSON and `public/index.html` together. The generated project cards and filters work on static hosting as well as with the Express server. Add a `demo` URL to a project only when a public demo is available.
+Edit `server/data/portfolio.json`, then run `npm run sync:portfolio`. Commit the updated JSON and `public/index.html` together. The generated skills, experience, education, certifications, project cards, and filters work on static hosting as well as with the Express server. Add a `demo` URL to a project only when a public demo is available.
 
 ## 🌐 Deploying to Vercel
 

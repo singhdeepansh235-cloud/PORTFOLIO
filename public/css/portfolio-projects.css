@@ -102,6 +102,41 @@
   color: var(--text-primary);
 }
 
+.project-period {
+  color: var(--text-secondary);
+  font: 0.75rem var(--font-mono);
+  margin-bottom: 12px;
+}
+
+.profile-skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.profile-skill {
+  padding: 10px 14px;
+  border: 1px solid var(--border-hover);
+  border-radius: 10px;
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-size: 0.9rem;
+}
+
+.timeline-details {
+  color: var(--text-secondary);
+}
+
+.cert-grid {
+  max-width: 1000px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.cert-card .cert-icon {
+  color: var(--accent-muted);
+  font-size: 1.5rem;
+}
+
 .project-card .project-desc {
   color: #b2b5c4;
 }
@@ -138,7 +173,9 @@
 }
 
 @media (max-width: 768px) {
-  .projects-grid {
+  .projects-grid,
+  .cert-grid,
+  .skills-grid {
     grid-template-columns: 1fr;
   }
 }
