@@ -5,7 +5,8 @@
   "main": "server/server.js",
   "scripts": {
     "start": "node server/server.js",
-    "dev": "node server/server.js"
+    "dev": "node server/server.js",
+    "sync:portfolio": "node scripts/sync-portfolio.js"
   },
   "keywords": [
     "portfolio",
@@ -19,7 +20,7 @@
     "cors": "^2.8.5",
     "dotenv": "^17.4.2",
     "express": "^4.21.0",
-    "nodemailer": "^9.0.1",
+    "nodemailer": "^10.6.8",
     "tailwindcss": "^4.3.1"
   }
 }

@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Deepansh Singh — Web Developer & Engineering Student. Portfolio showcasing projects, skills, and experience in web development, React Native, and software engineering.">
+    content="Deepansh Singh — engineering student and web developer. Explore projects in healthcare, education SaaS, and payroll management.">
   <meta name="keywords"
     content="Deepansh Singh, Portfolio, Web Developer, React Native, Engineering Student, Software Developer">
   <meta name="author" content="Deepansh Singh">
@@ -22,6 +22,7 @@
   <!-- Stylesheets -->
   <link rel="stylesheet" href="/css/style.css">
   <link rel="stylesheet" href="/css/animations.css">
+  <link rel="stylesheet" href="/css/portfolio-projects.css">
 
   <!-- Favicon (inline SVG) -->
   <link rel="icon"
@@ -49,7 +50,7 @@
         <li><a href="#contact" class="nav-cta">Contact</a></li>
       </ul>
 
-      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-controls="nav-links" aria-expanded="false">
         <span></span>
         <span></span>
         <span></span>
@@ -68,12 +69,13 @@
           <span class="name-highlight">Deepansh Singh</span>
         </h1>
         <p class="hero-tagline">
-          I'm a <span class="typed-text"></span><span class="cursor"></span>
+          I'm a <span class="typed-text" data-taglines="[&quot;Web Developer&quot;,&quot;Student Developer&quot;,&quot;Full-Stack Developer&quot;,&quot;Tech Enthusiast&quot;]">Web Developer</span><span class="cursor"></span>
         </p>
-        <p class="hero-description">
-          Engineering student passionate about building practical solutions with modern technologies. Turning ideas into
-          elegant, functional experiences.
-        </p>
+        <p class="hero-description">Engineering student and web developer building practical applications for healthcare, education, and business.</p>
+        <div class="hero-interests" aria-label="Current focus">
+          <span>Learning Git &amp; GitHub</span>
+          <span>Exploring cloud &amp; open source</span>
+        </div>
         <div class="hero-buttons">
           <a href="#projects" class="btn btn-primary">
             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
@@ -132,13 +134,9 @@
         <div class="about-text reveal-right">
           <div class="section-label">About Me</div>
           <h2>Building the future,<br>one line of code at a time.</h2>
-          <p class="about-desc">
-            I'm Deepansh Singh, an engineering student from Bahraich, Uttar Pradesh, with a strong passion for
-            technology and software development. I specialize in web development, React Native, and SQL — constantly
-            improving my craft through hands-on projects like Sentinel Fuzz and Life Link. As an NCC Group Captain, I've
-            developed strong leadership and organisational skills that complement my technical abilities. I'm always
-            eager to learn, build, and create user-focused applications that make a real impact.
-          </p>
+          <!-- profile-bio:start -->
+          <p class="about-desc">I&#39;m an engineering student and web developer building practical applications across the frontend and backend. My projects explore emergency coordination, education software, and payroll management. I&#39;m currently strengthening my Git and GitHub skills and exploring cloud computing and open source.</p>
+<!-- profile-bio:end -->
           <div class="about-cta">
             <a href="/resume.pdf" class="btn btn-primary" download>
               <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
@@ -152,7 +150,7 @@
           </div>
           <div class="about-stats">
             <div class="stat-card reveal stagger-1">
-              <div class="stat-number" data-count="2">0</div>
+              <div class="stat-number" data-count="4">0</div>
               <div class="stat-label">Projects</div>
             </div>
             <div class="stat-card reveal stagger-2">
@@ -346,94 +344,66 @@
       <div class="section-header reveal">
         <div class="section-label">Featured Work</div>
         <h2 class="section-title">Projects I've Built</h2>
-        <p class="section-subtitle">Real-world projects that showcase my ability to build practical, user-focused
-          solutions from concept to completion.</p>
+        <p class="section-subtitle">Explore my work across healthcare, education, business applications, and developer tooling.</p>
         <div class="section-divider"></div>
       </div>
 
+      <!-- project-filters:start -->
+      <div class="project-filters" role="group" aria-label="Filter projects">
+        <button type="button" class="project-filter" data-filter="all" aria-pressed="true">All projects</button>
+        <button type="button" class="project-filter" data-filter="Healthcare web app" aria-pressed="false">Healthcare web app</button>
+        <button type="button" class="project-filter" data-filter="Education SaaS" aria-pressed="false">Education SaaS</button>
+        <button type="button" class="project-filter" data-filter="Business application" aria-pressed="false">Business application</button>
+        <button type="button" class="project-filter" data-filter="Developer tooling" aria-pressed="false">Developer tooling</button>
+      </div>
+<!-- project-filters:end -->
       <div class="projects-grid">
-        <!-- Sentinel Fuzz -->
-        <div class="project-card reveal stagger-1">
-          <span class="project-featured-badge">Featured</span>
-          <div class="project-header">
-            <div class="project-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-              </svg>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/singhdeepansh235-cloud" target="_blank" rel="noopener" class="project-link"
-                aria-label="View on GitHub">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path
-                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-                </svg>
-              </a>
-              <a href="https://gaurd-nine.vercel.app" target="_blank" rel="noopener" class="project-link"
-                aria-label="Open project">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-                  <polyline points="15 3 21 3 21 9" />
-                  <line x1="10" y1="14" x2="21" y2="3" />
-                </svg>
-              </a>
-            </div>
+        <!-- project-cards:start -->
+        <article class="project-card" data-category="Healthcare web app">
+          <div class="project-card-top">
+            <div class="project-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 8.6c0 4.4-8.8 10.9-8.8 10.9S3.2 13 3.2 8.6a4.6 4.6 0 0 1 8.8-1.9 4.6 4.6 0 0 1 8.8 1.9Z"/></svg></div>
+            <span class="project-number">01</span>
           </div>
-          <h3 class="project-title">Sentinel Fuzz</h3>
-          <p class="project-desc">An advanced security testing tool designed to identify vulnerabilities through
-            intelligent fuzz testing. Built to automate the process of finding bugs and security flaws in web
-            applications and APIs.</p>
-          <div class="project-tags">
-            <span class="project-tag">Security</span>
-            <span class="project-tag">Testing</span>
-            <span class="project-tag">Web Development</span>
+          <p class="project-category">Healthcare web app</p>
+          <h3 class="project-title">LifeLink</h3>
+          <p class="project-desc">A web application for emergency blood requests, donor coordination, and ambulance tracking. The interface brings these workflows together in one place.</p>
+          <div class="project-tags"><span class="project-tag">JavaScript</span><span class="project-tag">React</span><span class="project-tag">Firebase</span></div>
+          <div class="project-actions"><a href="https://github.com/singhdeepansh235-cloud/Life-Link" target="_blank" rel="noopener noreferrer" aria-label="LifeLink source code">Source code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a href="https://life-link-3ci619h78-deepanshs-projects-74179176.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="LifeLink live demo">Live demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+        </article>
+        <article class="project-card" data-category="Education SaaS">
+          <div class="project-card-top">
+            <div class="project-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v5c4 3 8 3 12 0v-5m4-2v7"/></svg></div>
+            <span class="project-number">02</span>
           </div>
-        </div>
-
-        <!-- Life Link -->
-        <div class="project-card reveal stagger-2">
-          <span class="project-featured-badge">Featured</span>
-          <div class="project-header">
-            <div class="project-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path
-                  d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
-              </svg>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/singhdeepansh235-cloud" target="_blank" rel="noopener" class="project-link"
-                aria-label="View on GitHub">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path
-                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-                </svg>
-              </a>
-              <a href="https://life-link-sandy.vercel.app" target="_blank" rel="noopener" class="project-link"
-                aria-label="Open project">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-                  <polyline points="15 3 21 3 21 9" />
-                  <line x1="10" y1="14" x2="21" y2="3" />
-                </svg>
-              </a>
-            </div>
+          <p class="project-category">Education SaaS</p>
+          <h3 class="project-title">ClassPilot</h3>
+          <p class="project-desc">A multi-tenant SaaS starter for coaching institutes. Phase one includes institute registration, role-aware sign-in, and a responsive dashboard.</p>
+          <div class="project-tags"><span class="project-tag">TypeScript</span><span class="project-tag">React</span><span class="project-tag">FastAPI</span><span class="project-tag">PostgreSQL</span></div>
+          <div class="project-actions"><a href="https://github.com/singhdeepansh235-cloud/class-pilot" target="_blank" rel="noopener noreferrer" aria-label="ClassPilot source code">Source code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+        </article>
+        <article class="project-card" data-category="Business application">
+          <div class="project-card-top">
+            <div class="project-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></svg></div>
+            <span class="project-number">03</span>
           </div>
-          <h3 class="project-title">Life Link</h3>
-          <p class="project-desc">A life-saving application that connects people in need with emergency services and
-            resources. Designed to bridge the gap between individuals and critical support systems with real-time
-            connectivity.</p>
-          <div class="project-tags">
-            <span class="project-tag">React Native</span>
-            <span class="project-tag">Healthcare</span>
-            <span class="project-tag">Mobile App</span>
+          <p class="project-category">Business application</p>
+          <h3 class="project-title">Payroll Management System</h3>
+          <p class="project-desc">A full-stack employee management and payroll application with attendance, leave, payroll reporting, and a React interface backed by a Spring Boot API.</p>
+          <div class="project-tags"><span class="project-tag">Java</span><span class="project-tag">Spring Boot</span><span class="project-tag">React</span><span class="project-tag">Tailwind CSS</span></div>
+          <div class="project-actions"><a href="https://github.com/singhdeepansh235-cloud/payroll" target="_blank" rel="noopener noreferrer" aria-label="Payroll Management System source code">Source code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+        </article>
+        <article class="project-card" data-category="Developer tooling">
+          <div class="project-card-top">
+            <div class="project-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-12-2 16"/></svg></div>
+            <span class="project-number">04</span>
           </div>
-        </div>
+          <p class="project-category">Developer tooling</p>
+          <h3 class="project-title">Sentinal-Fuzz</h3>
+          <p class="project-desc">A Python project for web application security testing with a command-line interface and an optional browser dashboard. The repository is under active development.</p>
+          <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">FastAPI</span><span class="project-tag">Web Testing</span></div>
+          <div class="project-actions"><a href="https://github.com/singhdeepansh235-cloud/gaurd" target="_blank" rel="noopener noreferrer" aria-label="Sentinal-Fuzz source code">Source code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a href="https://gaurd-nine.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Sentinal-Fuzz live demo">Live demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+        </article>
+<!-- project-cards:end -->
       </div>
     </div>
   </section>

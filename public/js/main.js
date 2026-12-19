@@ -11,7 +11,21 @@ document.addEventListener('DOMContentLoaded', () => {
   initContactForm();
   initSmoothScroll();
   initBackToTop();
+  initProjectFilters();
 });
+
+function initProjectFilters() {
+  const filters = document.querySelectorAll('.project-filter');
+  const cards = document.querySelectorAll('.project-card[data-category]');
+  filters.forEach(filter => {
+    filter.addEventListener('click', () => {
+      filters.forEach(button => button.setAttribute('aria-pressed', String(button === filter)));
+      cards.forEach(card => {
+        card.hidden = filter.dataset.filter !== 'all' && card.dataset.category !== filter.dataset.filter;
+      });
+    });
+  });
+}
 
 /* ─── Navigation ────────────────────────────────────────── */
 function initNavigation() {
@@ -34,19 +48,27 @@ function initNavigation() {
 
   // Mobile toggle
   if (toggle && links) {
+    const setMenuOpen = open => {
+      toggle.classList.toggle('active', open);
+      links.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      document.body.style.overflow = open ? 'hidden' : '';
+    };
     toggle.addEventListener('click', () => {
-      toggle.classList.toggle('active');
-      links.classList.toggle('open');
-      document.body.style.overflow = links.classList.contains('open') ? 'hidden' : '';
+      setMenuOpen(!links.classList.contains('open'));
     });
 
-    // Close on link click
-    navAnchors.forEach(anchor => {
-      anchor.addEventListener('click', () => {
-        toggle.classList.remove('active');
-        links.classList.remove('open');
-        document.body.style.overflow = '';
-      });
+    links.querySelectorAll('a').forEach(anchor => {
+      anchor.addEventListener('click', () => setMenuOpen(false));
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && links.classList.contains('open')) {
+        setMenuOpen(false);
+        toggle.focus();
+      }
+    });
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 768) setMenuOpen(false);
     });
   }
 
@@ -114,13 +136,17 @@ function initTypingEffect() {
   const typedEl = document.querySelector('.typed-text');
   if (!typedEl) return;
 
-  const strings = [
-    'Web Developer',
-    'React Native Developer',
-    'Problem Solver',
-    'Tech Enthusiast',
-    'NCC Group Captain'
-  ];
+  let strings = ['Web Developer'];
+  try {
+    const configured = JSON.parse(typedEl.dataset.taglines || '[]');
+    if (Array.isArray(configured) && configured.length) strings = configured;
+  } catch {
+    return;
+  }
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    typedEl.textContent = strings[0];
+    return;
+  }
 
   let stringIndex = 0;
   let charIndex = 0;
@@ -167,6 +193,13 @@ function initTypingEffect() {
 /* ─── Stats Counter Animation ───────────────────────────── */
 function initStatsCounter() {
   const statNumbers = document.querySelectorAll('.stat-number');
+
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    statNumbers.forEach(el => {
+      el.textContent = el.dataset.count + (el.dataset.suffix || '');
+    });
+    return;
+  }
 
   const observer = new IntersectionObserver(
     (entries) => {

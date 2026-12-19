@@ -1,0 +1,150 @@
+/* Profile interests and project browser */
+:root {
+  --text-secondary: #a6a9b8;
+  --text-tertiary: #858b9e;
+}
+
+.hero-description {
+  margin-bottom: 18px;
+}
+
+.hero-interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.hero-interests span {
+  border: 1px solid var(--border-hover);
+  border-radius: 999px;
+  padding: 6px 12px;
+  color: var(--accent-muted);
+  background: var(--accent-glow);
+  font-size: 0.8rem;
+}
+
+.project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.project-filter {
+  border: 1px solid var(--border-hover);
+  border-radius: 999px;
+  padding: 9px 15px;
+  background: transparent;
+  color: #b5b8c8;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.project-filter[aria-pressed="true"] {
+  color: #fff;
+  background: rgba(124, 131, 243, 0.18);
+  border-color: var(--accent);
+}
+
+.project-filter:hover,
+.project-actions a:hover {
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.project-filter:focus-visible,
+.project-actions a:focus-visible {
+  outline: 2px solid var(--accent-muted);
+  outline-offset: 3px;
+}
+
+.projects-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+  background: var(--gradient-card);
+}
+
+.project-card[hidden] {
+  display: none;
+}
+
+.project-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.project-number {
+  color: #a1a6bb;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+}
+
+.project-category {
+  color: var(--accent-muted);
+  font-size: 0.75rem;
+  font-family: var(--font-mono);
+  margin-bottom: 8px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.project-card .project-title {
+  color: var(--text-primary);
+}
+
+.project-card .project-desc {
+  color: #b2b5c4;
+}
+
+.project-card .project-tag {
+  color: #b8bdd4;
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  border-top: 1px solid var(--border-hover);
+  padding-top: 18px;
+  margin-top: 24px;
+}
+
+.project-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent-muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.project-actions svg {
+  width: 15px;
+  height: 15px;
+}
+
+.project-card .project-tags {
+  margin-top: auto;
+}
+
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card:hover {
+    transform: none;
+  }
+}

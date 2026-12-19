@@ -4,17 +4,17 @@
     "title": "Web Developer & Engineering Student",
     "taglines": [
       "Web Developer",
-      "React Native Developer",
-      "Problem Solver",
+      "Student Developer",
+      "Full-Stack Developer",
       "Tech Enthusiast"
     ],
-    "bio": "I'm an engineering student with a deep passion for technology, software development, and building practical solutions. Skilled in web development, React Native, SQL, and problem solving — I bring ideas to life through clean code and intuitive design. With hands-on experience through projects like Sentinel Fuzz and Life Link, I'm constantly pushing boundaries and learning new technologies.",
+    "bio": "I'm an engineering student and web developer building practical applications across the frontend and backend. My projects explore emergency coordination, education software, and payroll management. I'm currently strengthening my Git and GitHub skills and exploring cloud computing and open source.",
     "location": "Bahraich, Uttar Pradesh",
     "relocate": "Willing to relocate to Lucknow, Uttar Pradesh",
     "email": "singhdeepansh235@gmail.com"
   },
   "stats": {
-    "projects": 2,
+    "projects": 4,
     "skills": 10,
     "certifications": 2
   },
@@ -66,26 +66,47 @@
   },
   "projects": [
     {
-      "title": "Sentinel Fuzz",
-      "description": "An advanced security testing tool designed to identify vulnerabilities through intelligent fuzz testing. Built to automate the process of finding bugs and security flaws in web applications and APIs.",
+      "title": "LifeLink",
+      "category": "Healthcare web app",
+      "description": "A web application for emergency blood requests, donor coordination, and ambulance tracking. The interface brings these workflows together in one place.",
       "tags": [
-        "Security",
-        "Testing",
-        "Web Development"
+        "JavaScript",
+        "React",
+        "Firebase"
       ],
-      "github": "https://gaurd-nine.vercel.app",
+      "github": "https://github.com/singhdeepansh235-cloud/Life-Link",
+      "demo": "https://life-link-3ci619h78-deepanshs-projects-74179176.vercel.app",
       "featured": true
     },
     {
-      "title": "Life Link",
-      "description": "A life-saving application that connects people in need with emergency services and resources. Designed to bridge the gap between individuals and critical support systems with real-time connectivity.",
+      "title": "ClassPilot",
+      "category": "Education SaaS",
+      "description": "A multi-tenant SaaS starter for coaching institutes. Phase one includes institute registration, role-aware sign-in, and a responsive dashboard.",
       "tags": [
-        "React Native",
-        "Healthcare",
-        "Mobile App"
+        "TypeScript",
+        "React",
+        "FastAPI",
+        "PostgreSQL"
       ],
-      "github": "https://life-link-sandy.vercel.app",
+      "github": "https://github.com/singhdeepansh235-cloud/class-pilot",
       "featured": true
+    },
+    {
+      "title": "Payroll Management System",
+      "category": "Business application",
+      "description": "A full-stack employee management and payroll application with attendance, leave, payroll reporting, and a React interface backed by a Spring Boot API.",
+      "tags": ["Java", "Spring Boot", "React", "Tailwind CSS"],
+      "github": "https://github.com/singhdeepansh235-cloud/payroll",
+      "featured": false
+    },
+    {
+      "title": "Sentinal-Fuzz",
+      "category": "Developer tooling",
+      "description": "A Python project for web application security testing with a command-line interface and an optional browser dashboard. The repository is under active development.",
+      "tags": ["Python", "FastAPI", "Web Testing"],
+      "github": "https://github.com/singhdeepansh235-cloud/gaurd",
+      "demo": "https://gaurd-nine.vercel.app",
+      "featured": false
     }
   ],
   "education": [
